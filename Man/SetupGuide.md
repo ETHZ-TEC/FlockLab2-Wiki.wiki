@@ -36,6 +36,7 @@ These components can either be on the same machine or distributed on separate se
 
 *  Copy the [webpage files](https://gitlab.ethz.ch/tec/public/flocklab/server/-/tree/master/webserver) to your webserver.
 *  Adjust the path to the `flocklab_config.ini` file in `include/config.php`.
+*  Adjust the XML validation template `xml/flocklab.xsd`.  
 
 <br />
 
