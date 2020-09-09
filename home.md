@@ -1,0 +1,127 @@
+<br />
+
+<img src="uploads/d31ccb7f99475432733af6feed0f9a53/flocklab_eth_logo.png">
+
+<br />
+<br />
+
+## FlockLab: A Testbed for Distributed, Synchronized Tracing and Proﬁling of Wireless Embedded Systems.
+  
+FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [Computer Engineering and Networks Laboratory](http://www.tik.ee.ethz.ch) at the [Swiss Federal Institute of Technology Zurich](http://www.ethz.ch) in Switzerland.
+
+<br />
+<table>
+  <tr>
+    <td valign="top" width="32%">
+      <h1>Overview</h1>
+      <ul>
+        <li><a href="news">News</a></li>
+        <li><a href="Man/Services">Services</a></li>
+        <li><a href="Man/Targets">Targets</a> (Sensor Node Architectures)</li>
+        <li><a href="https://flocklab.ethz.ch/user/statistics.php">Statistics</a></li>
+        <li><a href="screenshots">Screenshots</a></li>
+      </ul>
+    </td>
+    <td valign="top" width="32%">
+      <h1>Getting Started</h1>
+      <ul>
+        <li><a href="Man/QuickStart">Quickstart</a></li>
+        <li><a href="Man/Tutorials">Tutorials</a></li>
+        <li><a href="Man/Examples">Examples</a></li>
+        <li><a href="Man/HowTo">How-To's</a></li>
+        <br />
+      </ul>
+    </td>
+    <td valign="top" width="36%">
+      <h1>Usage</h1>
+      <ul>
+        <li><a href="https://user.flocklab.ethz.ch"><b>User Login</b></a></li>
+        <li><a href="Man/XmlConfig">XML Configuration File</a></li>
+        <li><a href="Man/GpioAssignmentTargetAdapter">GPIO Mapping for Targets</a></li>
+        <li><a href="Man/WebDAVMount">Get Test Results via WebDAV</a></li>
+        <br />
+      </ul>
+    </td>
+  </tr>
+
+  <tr>
+    <td valign="top">
+      <h1>Tools</h1>
+      <ul>
+        <li><a href="Man/flocklab-tools">flocklab-tools</a> (Python)</li>
+        <li><a href="Man/flocklab-cli">Command Line Tool</a></li>
+        <br />
+        <br />
+      </ul>
+    </td>
+    <td valign="top">
+      <h1>Monitoring</h1>
+      <ul>
+        <li><a href="https://carrel.ethz.ch/zabbix/screens.php?elementid=35">Observer Time Sync</a></li>
+        <li><a href="https://carrel.ethz.ch/zabbix/screens.php?elementid=36">Observer CPU Load</a></li>
+        <li><a href="https://carrel.ethz.ch/zabbix/screens.php?elementid=37">Observer Ambient Sensors</a></li>
+        <br />
+      </ul>
+    </td>
+    <td valign="top">
+      <h1>Publications</h1>
+      <ul>
+        <li><a href="citation">How to Cite FlockLab</a></li>
+        <li><a href="publications">List of Publications</a></li>
+        <br />
+        <br />
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h1>Contact</h1>
+      <ul>
+        <li><a href="people">About Us</a></li>
+        <li><a href="issues">Issues / Feature Requests</a></li>
+        <li><a href="https://groups.google.com/d/forum/flocklab-users">Mailing List</a></li>
+        <br />
+        <br />
+        <br />
+      </ul>
+    </td>
+    <td valign="top">
+      <h1>Software & HW Design</h1>
+      <ul>
+        <li><a href="">Setup Guide</a></li>
+        <li><a href="https://gitlab.ethz.ch/tec/public/flocklab/server">Server Software</a></li>
+        <li><a href="https://gitlab.ethz.ch/tec/public/flocklab/observer">Observer Software</a></li>
+        <li><a href="">Hardware Design Files</a></li>
+        <li><a href="uploads/204e4ddc4686c3ba32c42284f9648795/Specification_FlockBoard_TargetAdaptors.pdf">Target Adapter Specifications</a></li>
+        <br />
+      </ul>
+    </td>
+    <td valign="top">
+      <h1>FlockLab 1 (deprecated)</h1>
+      <ul>
+        <li><a href="Man/Description">Testbed Description</a></li>
+        <li><a href="Spec/Specifications">Specifications</a></li>
+        <li><a href="https://gitlab.ethz.ch/tec/public/flocklab/flocklab/">Software & HW Design Files</li>
+        <li><a href="Man/ServicesOld">Services</a></li>
+        <li><a href="Man/CoojaPlugin">Cooja Plugin to Visualize Results</a></li>
+        <li><a href="Man/XmlPortingGuide">Porting XML config for FlockLab 2</a></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+## News
+* September 2020: [FlockLab 2 open source software available](news#open-source-software)
+* July 2020: [New observers added](news#new-observers)
+* June 2020: [GPIO actuation and ARM debugging available](news#gpio-actuation-and-arm-debugging)
+* March 2020: [New target platform nRF52840](news#new-target-platform-nRF52840)
+* March 2020: [FlockLab 2 online!](news#flockLab-2-online)
+* Dec 2019: [flocklab-tools (Python Support for FlockLab)](news#dec-2019-flocklab-tools-python-support-for-flocklab)
+* Apr 2019: [Flocklab shell tool (CLI)](news#apr-2019-shell-tool)
+* Jan 2019: [Synchronization status](news#jan-2019-synchronization-status)
+* Aug 2018: [Monitoring of Observers](news#aug-2018-monitoring-of-observers)
+* Dec 2017: [Flocklab Statistics](/news#dec-2017-flocklab-statistics)
+
+<br>
