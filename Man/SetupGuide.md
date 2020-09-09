@@ -13,7 +13,8 @@ The FlockLab server must provide the following three components:
 *  test management  
 *  database  
 *  webpage  
-These can either be on the same machine or distributed on separate servers.  
+
+These components can either be on the same machine or distributed on separate servers.  
 
 ### Test management
 
