@@ -28,11 +28,7 @@ These components can either be on the same machine or distributed on separate se
 
 *  Create a MySQL-compatible database `flocklab` on your DB server.  
 *  Use the provided [template](https://gitlab.ethz.ch/tec/public/flocklab/server/-/tree/master/database) to create all necessary tables.
-*  Create the user `flocklab_testmng` and grant it access to the database `flocklab`:  
-   ```
-   CREATE USER 'flocklab_testmng'@'localhost' IDENTIFIED BY '[YOUR_PASSWORD]';
-   GRANT ALL PRIVILEGES ON flocklab.* TO 'flocklab_testmng'@'localhost';
-   ```
+*  Create the user `flocklab_testmng` and grant it access to the database `flocklab`.
 *  Start to populate the database tables: `tbl_serv_observer`, `tbl_serv_architectures`, `tbl_serv_platforms`, `tbl_serv_tg_adapt_types` and `tbl_serv_tg_adapt_list`.  
 *  Make sure the database access credentials in `flocklab_config.ini` on the test management server are correct.  
 
