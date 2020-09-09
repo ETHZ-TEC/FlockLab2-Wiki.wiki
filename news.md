@@ -6,7 +6,7 @@ The FlockLab 2 [server and observer software](https://gitlab.ethz.ch/tec/public/
 
 ----
 
-### July 2020: New observers added
+### July 2020: New observers
 
 We have added 4 new observers to FlockLab 2 (IDs 1, 15, 17, 25), three of which are remote locations in the city of Zurich. With long links of up to 2km, the testbed now facilitates testing of protocols based on the LoRa modulation.  
 [Observer locations and status page](https://flocklab.ethz.ch/user/testbedstatus.php)
