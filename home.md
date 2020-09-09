@@ -88,7 +88,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
     <td valign="top">
       <h1>Software & HW Design</h1>
       <ul>
-        <li><a href="">Setup Guide</a></li>
+        <li><a href="Man/SetupGuide">Setup Guide</a></li>
         <li><a href="https://gitlab.ethz.ch/tec/public/flocklab/server">Server Software</a></li>
         <li><a href="https://gitlab.ethz.ch/tec/public/flocklab/observer">Observer Software</a></li>
         <li><a href="Files/flocklab2_hw.zip">Hardware Design Files</a></li>
