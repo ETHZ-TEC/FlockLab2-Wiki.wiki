@@ -178,12 +178,12 @@ To use the power profiling service, define a `<powerProfilingConf>` block with t
 
 If you want to use the debug service, define a `<debugConf>` block with the following configuration elements:
 
-| *Element*  | *Description*                                                                                      | *Format*                        |
-|------------|----------------------------------------------------------------------------------------------------|---------------------------------|
-| `obsIds`* | One or more observer IDs for which this service should be used.                                    | ID(s) of the observer(s) to use |
+| *Element*  | *Description*                                                                                       | *Format*                        |
+|------------|-----------------------------------------------------------------------------------------------------|---------------------------------|
+| `obsIds`* | One or more observer IDs for which this service should be used.                                      | ID(s) of the observer(s) to use |
 | `gdbPort`  | If specified, a GDB server will be started on the observer and listening for incoming connections.<br />**Note:** The debug server is only started 10 seconds after the scheduled test start time!  | possible values: 2331 <br />**Remark:** SWV (SWO) will be available on port 2332    |
-| `cpuSpeed` | Specifies the target CPU speed. | frequency in Hertz (default: max. native speed of target)
-| `dataTraceConf` | Up to four blocks containing the data trace config for one global variable.                   | (see below)                     |
+| `cpuSpeed` | Specifies the target CPU speed (required if `dataTraceConf` is used).                               | frequency in Hertz (default: max. native speed of target)
+| `dataTraceConf` | Config for data trace of one global variable (up to 4 `dataTraceConf` blocks are supported).   | (see below)                     |
 
 \* mandatory elements
 
