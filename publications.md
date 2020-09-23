@@ -1,8 +1,9 @@
 # FlockLab Publications
 
 ## Conference Papers
-* [FlockLab 2: Multi-Modal Testing and Validation for Wireless IoT](https://openreview.net/forum?id=H6a78knAFnY)  
-  [\[Data for plots\]](https://polybox.ethz.ch/index.php/s/O45MhBYvWaqy2vP); Testbed software: [\[Server\]](https://gitlab.ethz.ch/tec/public/flocklab/server), [\[Observer\]](https://gitlab.ethz.ch/tec/public/flocklab/observer), [\[flocklab-tools\]](https://gitlab.ethz.ch/tec/public/flocklab/flocklab-tools); [\[Hardware Design Files\]](https://gitlab.ethz.ch/tec/public/flocklab/wiki/-/wikis/Files/flocklab2_hw.zip)
+* Roman Trüb, Reto Da Forno, Lukas Sigrist, Lorin Mühlebach, Andreas Biri, Jan Beutel and Lothar Thiele; [FlockLab 2: Multi-Modal Testing and Validation for Wireless IoT](https://www.research-collection.ethz.ch/handle/20.500.11850/442038)  
+CPS-​IoTBench 2020  
+[\[Data for plots\]](https://polybox.ethz.ch/index.php/s/O45MhBYvWaqy2vP); Testbed software: [\[Server\]](https://gitlab.ethz.ch/tec/public/flocklab/server), [\[Observer\]](https://gitlab.ethz.ch/tec/public/flocklab/observer), [\[flocklab-tools\]](https://gitlab.ethz.ch/tec/public/flocklab/flocklab-tools); [\[Hardware Design Files\]](https://gitlab.ethz.ch/tec/public/flocklab/wiki/-/wikis/Files/flocklab2_hw.zip)
 
 * R. Lim, B. Maag, L. Thiele; [Time-of-Flight Aware Time Synchronization for Wireless Embedded Systems](https://pub.tik.ee.ethz.ch/people/rlim/LMT2016.pdf)  
   EWSN 2016
