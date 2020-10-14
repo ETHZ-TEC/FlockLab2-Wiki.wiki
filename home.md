@@ -66,7 +66,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
     <td valign="top">
       <h1>Publications</h1>
       <ul>
-        <li><a href="citation">How to Cite FlockLab</a></li>
+        <li><a href="citation">How to Cite FlockLab 2</a></li>
         <li><a href="publications">List of Publications</a></li>
         <br />
         <br />
