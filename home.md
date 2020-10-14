@@ -83,6 +83,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
         <br />
         <br />
         <br />
+        <br />
       </ul>
     </td>
     <td valign="top">
@@ -94,6 +95,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
         <li><a href="Files/flocklab2_hw.zip">Hardware Design Files</a></li>
         <li><a href="https://octopart.com/bom-tool/oOaojNCD">Hardware BOM</a></li>
         <li><a href="uploads/204e4ddc4686c3ba32c42284f9648795/Specification_FlockBoard_TargetAdaptors.pdf">Target Adapter Specifications</a></li>
+        <br />
       </ul>
     </td>
     <td valign="top">
@@ -105,6 +107,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
         <li><a href="Man/ServicesOld">Services</a></li>
         <li><a href="Man/CoojaPlugin">Cooja Plugin to Visualize Results</a></li>
         <li><a href="Man/XmlPortingGuide">Porting XML config for FlockLab 2</a></li>
+        <li><a href="fl1_news">FlockLab 1 News</a></li>
       </ul>
     </td>
   </tr>
