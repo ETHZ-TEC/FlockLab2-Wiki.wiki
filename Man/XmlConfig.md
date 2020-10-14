@@ -114,7 +114,7 @@ To use the serial service, define a `<serialConf>` block with the following conf
 
 \* mandatory elements
 
-[How to connect to the serial service.](Services#serial-service-logging-forwarding)
+[How to connect to the serial service.](Man/Services#serial-service-logging-forwarding)
 
 <br />
 
