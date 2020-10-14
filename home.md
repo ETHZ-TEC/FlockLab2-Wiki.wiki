@@ -116,7 +116,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
 <br>
 
 ## News
-* September 2020: [FlockLab 2 open source software available](news#september-2020-open-source-software)
+* September 2020: [FlockLab 2 open source software & hardware available](news#september-2020-open-source-software-hardware)
 * July 2020: [New observers added](news#july-2020-new-observers)
 * June 2020: [GPIO actuation and ARM debugging available](news#june-2020-gpio-actuation-and-arm-debugging)
 * March 2020: [New target platform nRF52840](news#march-2020-new-target-platform-nRF52840)
