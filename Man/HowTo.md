@@ -36,7 +36,7 @@ Before embedding the target image into the XML file, it must be encoded in base6
 
 ## How to assign a different target image to each observer
 
-As documented on the [XML configuration help page](https://gitlab.ethz.ch/tec/public/flocklab/flocklab/-/wikis/Man/XmlConfig), it is possible to include several `<targetConf>` blocks in the XML config file. Assigning a separate target image to an observer is straight forward as shown in the following example:  
+As documented on the [XML configuration help page](Man/XmlConfig), it is possible to include several `<targetConf>` blocks in the XML config file. Assigning a separate target image to an observer is straight forward as shown in the following example:  
 ```
     <targetConf>
         <obsIds>2</obsIds>

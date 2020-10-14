@@ -114,7 +114,7 @@ To use the serial service, define a `<serialConf>` block with the following conf
 
 \* mandatory elements
 
-[How to connect to the serial service.](https://gitlab.ethz.ch/tec/public/flocklab/flocklab/-/wikis/Services#serial-service-logging-forwarding)
+[How to connect to the serial service.](Services#serial-service-logging-forwarding)
 
 <br />
 
@@ -206,4 +206,3 @@ Notes:
 * The datatrace feature only works with ARM Cortex M4 targets, i.e. `DPP2LoRa` and `nRF5`. The target image in `<targetConf>` has to be provided in the ELF file format.
 * Correct CPU frequency needs to be set with the `cpuSpeed` config element (see `debugConf` above).
 * [SWO pin](Man/GpioAssignmentTargetAdapter) needs to be configured in SWO mode. 
-

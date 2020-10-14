@@ -2,7 +2,7 @@
 
 ### September 2020: Open source software
 
-The FlockLab 2 [server and observer software](https://gitlab.ethz.ch/tec/public/flocklab) as well as all the [hardware design files](https://gitlab.ethz.ch/tec/public/flocklab/wiki/-/wikis/Files/flocklab2_hw.zip) are now publicly available!
+The FlockLab 2 [server and observer software](https://gitlab.ethz.ch/tec/public/flocklab) as well as all the [hardware design files](Files/flocklab2_hw.zip) are now publicly available!
 
 ----
 
