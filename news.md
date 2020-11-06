@@ -2,7 +2,7 @@
 
 ### November 2020: New observers installed
 
-We have installed 9 new observers on our office floor, bringing the total amount of FlockLab 2 observers to 25!
+We have installed 12 new observers on our office floor, bringing the total amount of FlockLab 2 observers to 28!
 
 ----
 
