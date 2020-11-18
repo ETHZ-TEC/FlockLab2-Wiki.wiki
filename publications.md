@@ -30,6 +30,9 @@ CPS-​IoTBench 2020
   Poster abstract for SenSys '09, Berkley, CA, USA, 2009
 
 ## Student Projects
+* J. Huwyler; [PTP Time Synchronization for FlockLab 2](https://pub.tik.ee.ethz.ch/students/2020-FS/SA-2020-01.pdf)  
+  Semester Thesis, ETH Zurich, Switzerland, 2020
+
 * F. Wernli; [Frequency Spectrum Monitoring for FlockLab](https://pub.tik.ee.ethz.ch/students/2019-FS/SA-2019-08.pdf)  
   Semester Thesis, ETH Zurich, Switzerland, 2019
 
