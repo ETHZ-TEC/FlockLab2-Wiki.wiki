@@ -1,5 +1,7 @@
 # FlockLab 2 Services
 
+A detailed description of the services can be found in our [paper](publications).  
+
 ## Reprogramming & Power Supply
 Refer to the [XML configuration](Man/XmlConfig#target-configuration). 
 
@@ -16,6 +18,10 @@ nc serial.flocklab.ethz.ch 50110
 ## GPIO Tracing
 Refer to the [XML configuration](Man/XmlConfig#gpio-tracing-service-configuration). 
 
+Sampling rate: 10MHz
+Accuracy (GNSS synchronization): ~250ns
+Accuracy (PTP synchronization): ~3us
+
 ## GPIO Actuation
 Refer to the [XML configuration](Man/XmlConfig#gpio-actuation-service-configuration). 
 
@@ -25,6 +31,14 @@ Refer to the [XML configuration](Man/XmlConfig#power-profiling-service-configura
 ## Debugging Service
 Refer to the [XML configuration](Man/XmlConfig#debug-configuration). 
 
+## Time synchronization
+
+The observers are time synchronized either via a GNSS receiver or the PTP.  
+Details can be found on the [observer status page](https://flocklab.ethz.ch/user/nodelist.php).
+
+<br />
 
 # Current Limitations
-* GPIO tracing may be partially unavailable due to current issues with GNSS based time synchronization.    
+* GPIO tracing may be partially unavailable due to current issues with the time synchronization. The synchronization status of all observers is monitored on [this page](https://carrel.ethz.ch/zabbix/screens.php?elementid=35).
+
+<br />
