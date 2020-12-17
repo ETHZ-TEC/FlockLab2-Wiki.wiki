@@ -18,9 +18,9 @@ nc serial.flocklab.ethz.ch 50110
 ## GPIO Tracing
 Refer to the [XML configuration](Man/XmlConfig#gpio-tracing-service-configuration). 
 
-Sampling rate: 10MHz
-Accuracy (GNSS synchronization): ~250ns
-Accuracy (PTP synchronization): ~3us
+Sampling rate: 10MHz  
+Accuracy (GNSS synchronization): ~250ns  
+Accuracy (PTP synchronization): ~3us  
 
 ## GPIO Actuation
 Refer to the [XML configuration](Man/XmlConfig#gpio-actuation-service-configuration). 
