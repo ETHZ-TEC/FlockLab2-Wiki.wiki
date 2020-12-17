@@ -39,6 +39,6 @@ Details can be found on the [observer status page](https://flocklab.ethz.ch/user
 <br />
 
 # Current Limitations
-* GPIO tracing may be partially unavailable due to current issues with the time synchronization. The synchronization status of all observers is monitored on [this page](https://carrel.ethz.ch/zabbix/screens.php?elementid=35).
+* GPIO tracing may be partially unavailable due to issues with the time synchronization. The synchronization status of all observers is monitored on [this page](https://carrel.ethz.ch/zabbix/screens.php?elementid=35).
 
 <br />
