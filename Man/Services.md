@@ -33,7 +33,7 @@ Refer to the [XML configuration](Man/XmlConfig#debug-configuration).
 
 ## Time synchronization
 
-The observers are time synchronized either via a GNSS receiver or the PTP.  
+The observers are time synchronized either via a GNSS receiver or PTP.  
 Details can be found on the [observer status page](https://flocklab.ethz.ch/user/nodelist.php).
 
 <br />
