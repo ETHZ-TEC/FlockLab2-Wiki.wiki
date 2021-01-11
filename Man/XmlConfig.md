@@ -53,6 +53,7 @@ The element `<generalConf>` defines the general test configuration.
 | `custom`             | A custom tag, can contain arbitrary user defined data. Note: tags `<...>` are not allowed within this element.                      | max. 4096 characters                                                        |
 | `schedule`*          | Defines the test start time and duration.                    |                                                                             |
 | `emailResults`       | If set, the test results are emailed to the user by the end of the test. The email address is taken from the user account settings. | possible values: `yes`, `no`. Default: `no` |
+| `abortOnError`       | Whether the test should be aborted if an error is detected during the test setup. By default FlockLab will try to run the test even if some services or observers fail to start the test. If this option is enabled, the test will be aborted on *all* observers if an error is detected during test setup on any of the used observers. | possible values: `yes`, `no`. Default: `no`
 
 \* mandatory elements
 
