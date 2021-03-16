@@ -30,8 +30,6 @@ optional arguments:
                         delete test
   -g <testid>, --get <testid>
                         get test results (via https)
-  -f <testid>, --fetch <testid>
-                        fetch test results (via webdav) [NOT IMPLEMENTED YET!]
   -o <platform>, --observers <platform>
                         get a list of the currently available (online)
                         observers
