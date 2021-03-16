@@ -25,7 +25,6 @@ OPTIONS:
    -a <testid>:         abort test
    -d <testid>:         delete test
    -g <testid>:         get test results (via https)
-   -f <testid>:         fetch test results (via webdav)
    -o <platform>:       get a list of the currently available (online) observers
    -p:                  get a list of the available platforms
    -h:                  display help
