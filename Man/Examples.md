@@ -12,6 +12,13 @@ Note that you will also need to download the [nRF5 SDK](https://www.nordicsemi.c
 
 <br />
 
+## nRF5: RIOT OS
+
+A RIOT port for the nRF5 on FlockLab is available [here](https://github.com/MBradbury/RIOT/tree/nrf52840-flocklab).  
+
+<br />
+
+
 ## DPP: Hello World
 
 To run a basic 'Hello World' example on our Dual Processor Platform, follow these steps (tested on a Linux machine):
