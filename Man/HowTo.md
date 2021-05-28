@@ -135,7 +135,7 @@ The data trace service is typically used to keep track of a the value of a varia
         <cpuSpeed>48000000</cpuSpeed>
         <dataTraceConf>
             <variable>0x20003000</variable>
-            <mode>W</mode>
+            <mode>W PC</mode>
             <size>16</size>
         </dataTraceConf>
     </debugConf>
