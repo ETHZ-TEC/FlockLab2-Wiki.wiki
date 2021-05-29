@@ -11,7 +11,7 @@
   author={Tr{\"u}b, Roman and Da Forno, Reto and Sigrist, Lukas and M{\"u}hlebach, Lorin and Biri, Andreas and Beutel, Jan and Thiele, Lothar},
   booktitle={3rd Workshop on Benchmarking Cyber-Physical Systems and Internet of Things (CPS-IoTBench 2020)},
   year={2020},
-  organization={ETH Zurich, Computer Engineering and Networks Laboratory (TIK)}
+  organization={ETH Zurich, Computer Engineering and Networks Laboratory (TIK)},
   url={https://doi.org/10.3929/ethz-b-000442038},
   doi={10.3929/ethz-b-000442038},
 }
