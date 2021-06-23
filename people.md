@@ -26,22 +26,21 @@ Switzerland
 [Reto Da Forno](https://www.ee.ethz.ch/de/departement/personen-a-bis-z/person-detail.html?persid=147294)  
 Technical Staff  
 
-[Roman Trueb](https://www.ee.ethz.ch/de/departement/personen-a-bis-z/person-detail.MTc5NDgz.TGlzdC80MTUsLTE2NTA1ODk4MjA=.html)  
+[Roman Trüb](https://ee.ethz.ch/de/departement/personen-a-bis-z/person-detail.MTc5NDgz.TGlzdC8zMjc5LC0xNjUwNTg5ODIw.html)  
 PhD Student   
 
 
 ## Contributors
 
-* *Dr. Jan Beutel*: Postdoctoral Researcher, testbed concept and design
-* *Roman Trüb*: PhD, development of FlockLab2
+* *Dr. Jan Beutel*: Postdoctoral researcher, testbed concept and design
+* *Roman Trüb*: PhD student, development of FlockLab2
 * *Lorin Mühlebach*: Semester thesis: FlockLab 2 hardware design
 * *Reto Da Forno*, Technical staff, development, management and maintenance of the testbed
-* *Roman Lim*: PhD, Development, management and maintenance of testbed
+* *Roman Lim*: PhD student, Development, management and maintenance of testbed
 * *Roman May*: Semester thesis: Advanced testbed resource allocation (Parallel tests)
 * *Andreas Büchel*: Semester thesis: Cooja plugin for FlockLab
 * *Balz Maag*: Master thesis: Distributed time pulse
 * *Benjamin Dissler*: Master thesis: FPGA extension
 * *Mustafa Yuecel*: Technical staff, hardware design
 * *​Christoph Walser*: Technical staff, design and realization of the testbed infrastructure
-* *​Matthias Woehrle*: PhD, testbed concept and early design
-
+* *​Matthias Woehrle*: PhD student, testbed concept and early design
