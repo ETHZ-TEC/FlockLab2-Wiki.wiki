@@ -116,7 +116,7 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
 <br>
 
 ## News
-* July 2021: [Open source code for the DPP2LoRa platform](new#Open-source-code-for-the-DPP2LoRa-platform)
+* July 2021: [Open source code for the DPP2LoRa platform](news#Open-source-code-for-the-DPP2LoRa-platform)
 * November 2020: [New observers installed](news#New-observers-installed)
 * September 2020: [FlockLab 2 open source software & hardware available](news#september-2020-open-source-software-hardware)
 * July 2020: [New observers added](news#july-2020-new-observers)
