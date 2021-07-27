@@ -1,5 +1,11 @@
 # News
 
+### July 2021: Open-source code for the DPP2LoRa platform
+
+Our 'Flora' code base for the DPP2LoRa platform is now [publicly available](https://gitlab.ethz.ch/tec/public/flora).
+
+----
+
 ### November 2020: New observers installed
 
 We have installed 14 new observers on our office floor, bringing the total number of FlockLab 2 observers to 30!
