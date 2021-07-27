@@ -13,7 +13,7 @@ Learn about the registration for a FlockLab user account, how to set up all need
 
 ----
 ### Registration
-If you do not yet have a user account for FlockLab, head to the [registration page](https://user.flocklab.ethz.ch/user/user_register.php) and follow the instructions to sign up for FlockLab. As the accounts are activated manually by an administrator, it might take a day or two before you get an email with your registration confirmation. Meanwhile, you can set up all the needed toolchains and get ready to start. Please do also register for the FlockLab user mailinglist which is used for questions and answers as well as for feedback and important announcements such as outages and topology changes: https://groups.google.com/d/forum/flocklab-users
+If you do not yet have a user account for FlockLab, head to the [registration page](https://user.flocklab.ethz.ch/user/user_register.php) and follow the instructions to sign up for FlockLab. As the accounts are activated manually by an administrator, it might take a day or two before you get an email with your registration confirmation. Meanwhile, you can set up all the needed toolchains and get ready to start. <del>Please do also register for the FlockLab user mailinglist which is used for questions and answers as well as for feedback and important announcements such as outages and topology changes: https://groups.google.com/d/forum/flocklab-users</del>
 
 
 ----
