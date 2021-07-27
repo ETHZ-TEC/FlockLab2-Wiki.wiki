@@ -126,3 +126,8 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
 * Dec 2019: [flocklab-tools (Python Support for FlockLab)](news#dec-2019-flocklab-tools-python-support-for-flocklab)
 
 <br>
+<br>
+
+<img src="uploads/ea514d46fab2c59eb27bbd9b2e93eaa1/flocklab_observer.jpg" />
+
+<br>
