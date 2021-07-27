@@ -2,7 +2,7 @@
 
 ### July 2021: Open-source code for the DPP2LoRa platform
 
-Our 'Flora' code base for the DPP2LoRa platform is now [publicly available](https://gitlab.ethz.ch/tec/public/flora).
+Our 'Flora' code base for the DPP2LoRa platform is now [available](https://gitlab.ethz.ch/tec/public/flora)!
 
 ----
 
