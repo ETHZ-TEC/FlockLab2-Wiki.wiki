@@ -76,3 +76,7 @@ To run a simple 'Blink LED' application on the platform, follow these steps:
    ```
 
 <br />
+
+## DPP2 LoRa: LWB
+
+A simplified Low-Power Wireless Bus implementation for the DPP2LoRa platform with the SX1262 radio is available as part of the [Flora code base](https://gitlab.ethz.ch/tec/public/flora). Please have a look at the [wiki page](https://gitlab.ethz.ch/tec/public/flora/wiki) to learn more about Flora and the DPP2 LoRa platform.
