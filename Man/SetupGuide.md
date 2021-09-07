@@ -63,3 +63,14 @@ A guide on how to prepare the observer hardware is available [on request](people
    *  Replace the public key in [`debian/config/user`](https://gitlab.ethz.ch/tec/public/flocklab/observer/-/tree/master/debian/config/user) with your own.
 1. Run the [main setup script](https://gitlab.ethz.ch/tec/public/flocklab/observer/-/blob/master/setup_observer.sh) to install all required packages, tools and scripts on the BeagleBone: `./setup_observer.sh [beaglebone_address]`
 1. Pair the BeagleBone with a FlockLab 2 cape and install the correct calibration files. Don't forget to also connect the cape to the BB with a microUSB cable (you can use the one that comes with the BB).
+
+
+### Alternative setup procedure with RocketLogger 2.0 software
+
+1. Clone the latest [RocketLogger repository](https://github.com/ETHZ-TEC/RocketLogger.git) to your computer and switch to the branch `flocklab`.
+1. Navigate to the directory `software/system` and follow the [setup guide ("Remote Setup")](https://github.com/ETHZ-TEC/RocketLogger/tree/flocklab/software/system).
+1. After the remote setup you should be able to login to the device via SSH:
+   ```
+   ssh -i setup/user/rocketlogger.default_rsa -p 2322 flocklab@[ip-addr]
+   ```
+1. Continue by installing all FlockLab-specific files and dependencies by running `setup_observer.sh` from the [`rl2.0` branch in the FlockLab observer repository](https://gitlab.ethz.ch/tec/public/flocklab/observer/-/tree/rl2.0).
