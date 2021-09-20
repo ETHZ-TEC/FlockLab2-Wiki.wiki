@@ -17,5 +17,36 @@
 }
 ```
 
-## Full List of Publications
+# Full List of Publications
 A full list of FlockLab related publications is available [here](publications). 
+
+# Data Sets
+## FlockLab 2 Software
+* [GitLab Repositories](https://gitlab.ethz.ch/tec/public/flocklab)
+* [ETH Zurich Library Entry](https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117342224805503)
+* BibTeX:
+  ```
+  @misc{flocklab2software2021,
+    author={Da Forno, Reto and Trüb, Roman and Walser, Christoph and Lim, Roman and Sigrist, Lukas and Daschinger, Lukas and Meyer, Matthias and Biri, Andreas},
+    publisher={ETH Zurich},
+    title={FlockLab 2 Software},
+    year={2021},
+    doi={10.5905/ethz-1007-291},
+    url={https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117342224805503}
+  }
+  ```
+
+## FlockLab 2 Hardware Design
+* [GitLab Download](https://gitlab.ethz.ch/tec/public/flocklab/wiki/-/wikis/Files/flocklab2_hw.zip)
+* [ETH Zurich Library Entry](https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117342100105503)
+* BibTeX:
+  ```
+  @misc{flocklab2hardwaredesign2021,
+    author={Da Forno, Reto and Mühlebach, Lorin and Sigrist, Lukas and Trüb, Roman},
+    publisher={ETH Zurich},
+    title={FlockLab 2 Hardware Design},
+    year={2021},
+    doi={10.5905/ethz-1007-303},
+    url={https://eth.swisscovery.slsp.ch/permalink/41SLSP_ETH/lshl64/alma99117342100105503}
+  }
+  ```
