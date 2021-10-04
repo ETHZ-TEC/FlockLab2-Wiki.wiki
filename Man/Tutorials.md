@@ -7,7 +7,7 @@
 # FlockLab Tutorials
 
 <br />
-:warning:  A new tutorial is under construction!
+:warning: <b>This tutorial is deprecated and should only be used as a rough guide line. Certain parts may not work anymore since the required tools are no longer available or fully supported on the most recent operating systems.</b>
 <br />
 <br />
 
