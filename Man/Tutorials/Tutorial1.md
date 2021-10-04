@@ -32,9 +32,5 @@ Once you have an active FlockLab user account and TinyOS is ready to be used, lo
 ### Test configuration XML
 FlockLab uses an XML configuration file to configure tests. There is a template available from [here](https://www.flocklab.ethz.ch/user/xml/flocklab_template.xml) as well as the corresponding XML schema ([here](https://www.flocklab.ethz.ch/user/xml/flocklab.xsd)) against which the XML is validated. Normally you do not need to download the XML schema as validation can be done directly from within the web interface. Explanations on the individual XML elements can be found on the [corresponding wiki page](Man/XmlConfig).
 
-### WebDAV directory
-In addition to the web interface, FlockLab provides a mountable read-only web-directory using  WebDAV that contains all your test configurations, test images and test results. If you want to use it, please refer to the [corresponding wiki page](Man/WebDAVMount) on how to set it up.
-
-
 
 [Tutorial 2: Getting Started and Serial Service](Man/Tutorials/Tutorial2)
