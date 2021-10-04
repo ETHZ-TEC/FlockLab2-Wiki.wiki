@@ -6,8 +6,7 @@
 
 # FlockLab Tutorial 3: GPIO Tracing
 
-----
-== Introduction ==#introduction
+
 Learn how to use the GPIO tracing service and how to upload target images which are embedded into the test configuration.
 
 
