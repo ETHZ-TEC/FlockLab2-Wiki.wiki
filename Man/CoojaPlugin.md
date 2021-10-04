@@ -1,7 +1,7 @@
 # Cooja FlockLab Plugin
 
 <br />
-:warning: Note: this plugin is deprecated and not compatible with the FlockLab 2 test results.  
+:warning: <b>Note: this plugin is deprecated and not compatible with the FlockLab 2 test results.  </b>
 <br />
 <br />
 
