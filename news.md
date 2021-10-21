@@ -1,5 +1,13 @@
 # News
 
+### October 2021: Power measurement aggregation
+
+Power measurements can now be aggregated on the server, i.e. the actual sampling rate on the target can be higher than what you get in the results. Since the aggregated values are averages, measurement accuracy remains unchanged, but temporal resolution is traded in for a smaller file size.  
+The aggregation feature is useful for sampling rates higher than 1kHz, since for slower rates the samples are already aggregates by default.  
+Check out the [XML config guide](https://gitlab.ethz.ch/tec/public/flocklab/wiki/-/wikis/Man/XmlConfig#power-profiling-service-configuration) for more details.
+
+----
+
 ### July 2021: Open-source code for the DPP2LoRa platform
 
 Our 'Flora' code base for the DPP2LoRa platform is now [available](https://gitlab.ethz.ch/tec/public/flora)!
