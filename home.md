@@ -116,14 +116,14 @@ FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [C
 <br>
 
 ## News
-* October 2021: [Feature update: power measurement aggregation](news#Feature-update-power-measurement-aggregation)
-* July 2021: [Open-source code for the DPP2LoRa platform](news#Open-source-code-for-the-DPP2LoRa-platform)
-* November 2020: [New observers installed](news#New-observers-installed)
-* September 2020: [FlockLab 2 open source software & hardware available](news#september-2020-open-source-software-hardware)
+* Oct 2021: [Power measurement aggregation](news#october-2021-power-measurement-aggregation)
+* July 2021: [Open-source code for the DPP2LoRa platform](news#july-2021-open-source-code-for-the-dpp2lora-platform)
+* Nov 2020: [New observers installed](news#november-2020-new-observers-installed)
+* Sept 2020: [FlockLab 2 open source software & hardware available](news#september-2020-open-source-software-hardware)
 * July 2020: [New observers added](news#july-2020-new-observers)
 * June 2020: [GPIO actuation and ARM debugging available](news#june-2020-gpio-actuation-and-arm-debugging)
-* March 2020: [New target platform nRF52840](news#march-2020-new-target-platform-nRF52840)
-* March 2020: [FlockLab 2 online!](news#march-2020-flockLab-2-online)
+* Mar 2020: [New target platform nRF52840](news#march-2020-new-target-platform-nrf52840)
+* Mar 2020: [FlockLab 2 online!](news#march-2020-flockLab-2-online)
 * Dec 2019: [flocklab-tools (Python Support for FlockLab)](news#dec-2019-flocklab-tools-python-support-for-flocklab)
 
 <br>
