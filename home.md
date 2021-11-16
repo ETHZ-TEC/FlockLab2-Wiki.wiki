@@ -7,7 +7,7 @@
 
 ## FlockLab: A Testbed for Distributed, Synchronized Tracing and Proﬁling of Wireless Embedded Systems.
   
-FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [Computer Engineering and Networks Laboratory](http://www.tik.ee.ethz.ch) at the [Swiss Federal Institute of Technology Zurich](http://www.ethz.ch) in Switzerland.
+FlockLab is a wireless sensor network (WSN) testbed, developed and run by the [Computer Engineering and Networks Laboratory](http://www.tik.ee.ethz.ch) at [ETH Zurich](http://www.ethz.ch) in Switzerland.
 
 <br />
 <table>
