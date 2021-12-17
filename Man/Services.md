@@ -12,7 +12,7 @@ The serial service works both ways: a node can send data to an observer, but you
 
 You can thus connect to e.g. Observer 10 using `nc` by issuing the following command:
 ```
-nc serial.flocklab.ethz.ch 50110
+nc flocklab.ethz.ch 50110
 ```
 
 ## GPIO Tracing
@@ -33,7 +33,7 @@ Refer to the [XML configuration](Man/XmlConfig#debug-configuration).
 
 ## Time synchronization
 
-The observers are time synchronized either via a GNSS receiver or PTP.  
+The observers are time-synchronized either via a GNSS receiver or PTP.  
 Details can be found on the [observer status page](https://flocklab.ethz.ch/user/nodelist.php).
 
 <br />
