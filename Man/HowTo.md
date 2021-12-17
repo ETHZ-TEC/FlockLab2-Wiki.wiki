@@ -97,7 +97,7 @@ As documented on the [XML configuration help page](Man/XmlConfig), it is possibl
 
 In order to use the serial proxy service, you need to include the element `<remoteIp>` in the XML config. Note that the field can be left blank, in which case the server will automatically use the IP address of the client that uploads the test configuration (IPv4 required!). Once the test has started, you can connect to the target, e.g. via the command line tool `ncat`:
 ```
-ncat serial.flocklab.ethz.ch 50110
+ncat flocklab.ethz.ch 50110
 ```
 The port number defines which observer you access (port number = 50100 + observer ID). In the example above, you would connect to observer 10.
 Alternative command line tools for `ncat` are e.g. `nc`, `netcat` or `socat`.
