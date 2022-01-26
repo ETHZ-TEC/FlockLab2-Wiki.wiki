@@ -1,6 +1,9 @@
 # FlockLab Publications
 
-## Conference Papers
+## Journal and Conference Papers
+* Roman Trüb, Reto Da Forno, Lukas Daschinger, Andreas Biri, Jan Beutel, Lothar Thiele; [Non-Intrusive Distributed Tracing of Wireless IoT Devices with the FlockLab 2 Testbed](https://www.research-collection.ethz.ch/handle/20.500.11850/500676)  
+  ACM Transactions on Internet of Things, 2021
+
 * Roman Trüb, Reto Da Forno, Lukas Sigrist, Lorin Mühlebach, Andreas Biri, Jan Beutel and Lothar Thiele; [FlockLab 2: Multi-Modal Testing and Validation for Wireless IoT](https://www.research-collection.ethz.ch/handle/20.500.11850/442038)  
 CPS-​IoTBench 2020  
 [\[Data for plots\]](https://polybox.ethz.ch/index.php/s/O45MhBYvWaqy2vP); Testbed software: [\[Server\]](https://gitlab.ethz.ch/tec/public/flocklab/server), [\[Observer\]](https://gitlab.ethz.ch/tec/public/flocklab/observer), [\[flocklab-tools\]](https://gitlab.ethz.ch/tec/public/flocklab/flocklab-tools); [\[Hardware Design Files\]](Files/flocklab2_hw.zip); also see [Howto Cite](citation) page
@@ -14,14 +17,17 @@ CPS-​IoTBench 2020
 * R. Lim, F. Ferrari, M. Zimmerling, C. Walser, P. Sommer, J. Beutel; [FlockLab: A Testbed for Distributed, Synchronized Tracing and Profiling of Wireless Embedded Systems](https://pub.tik.ee.ethz.ch/people/rlim/LFZWSB2013.pdf)  
   IPSN '13, Philadelphia, Pennsylvania, USA
 
+
 ## Datasets
 
-* Romain Jacob, Reto Da Forno, Roman Trüb, Andreas Biri, and Lothar Thiele. 2019. [Dataset: Wireless Link Quality Estimation on FlockLab - and Beyond](https://doi.org/10.3929/ethz-b-000355846). In Proceedings of the 2nd Workshop on Data Acquisition To Analysis.  
+* Romain Jacob, Reto Da Forno, Roman Trüb, Andreas Biri, and Lothar Thiele; [Dataset: Wireless Link Quality Estimation on FlockLab - and Beyond](https://doi.org/10.3929/ethz-b-000355846). In Proceedings of the 2nd Workshop on Data Acquisition To Analysis.  
 [[Abstract](https://doi.org/10.3929/ethz-b-000355846)] 
 [[Dataset (v1.4.1)](http://doi.org/10.5281/zenodo.3731498)]
 
+
 ## Posters and Demos
-* Roman Trüb, Reto Da Forno, Tonio Gsell, Jan Beutel, and Lothar Thiele. 2019. [A testbed for long-range LoRa communication: demo abstract](https://www.research-collection.ethz.ch/bitstream/handle/20.500.11850/338740/IPSN2019_FlockLab_Longrange.pdf). In Proceedings of the 18th International Conference on Information Processing in Sensor Networks (IPSN '19). ACM, New York, NY, USA, 342-343. DOI: https://doi.org/10.1145/3302506.3312484 
+* Roman Trüb, Reto Da Forno, Tonio Gsell, Jan Beutel, and Lothar Thiele. 2019. [A testbed for long-range LoRa communication](https://www.research-collection.ethz.ch/handle/20.500.11850/338740)  
+  Demo abstract for IPSN '19, Montreal, Canada, 2019
 
 * R. Lim, C. Walser, F. Ferrari, M. Zimmerling, J. Beutel; [Distributed and Synchronized Measurements with FlockLab](https://pub.tik.ee.ethz.ch/people/rlim/lwfzb2012a.pdf)  
   Demo abstract for SenSys '12, Toronto, Canada, 2012
