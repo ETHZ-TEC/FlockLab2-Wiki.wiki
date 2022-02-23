@@ -14,6 +14,7 @@ You can thus connect to e.g. Observer 10 using `nc` by issuing the following com
 ```
 nc flocklab.ethz.ch 50110
 ```
+The max. line length for the serial service is 4095 bytes.
 
 ## GPIO Tracing
 Refer to the [XML configuration](Man/XmlConfig#gpio-tracing-service-configuration). 
