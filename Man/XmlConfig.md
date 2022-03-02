@@ -154,7 +154,7 @@ To use the GPIO actuation service, define a `<gpioActuationConf>` block with the
 | `level`*  | Subelement of `<pinConf>`. Defines to which level the pin is to be actuated.                                                                          | possible values: `low`, `high`, `toggle` |
 | `offset`* | Subelement of `<pinConf>`. Defines an event relative to the start time of the whole test (offset in seconds).                                         | float value between 0.0 and 4000.0       |
 | `period`   | Subelement of `<pinConf>`. If set, the event will be periodic with the chosen period (in seconds). Within one period, the pin will be toggled twice.  | float value between 0.001 and 1000.0     |
-| `count`    | Subelement of `<pinConf>`. Defines the number of cycles for periodic events. One cycle last for one period and consists of two pin toggling events.   | int value between 1 and 500              |
+| `count`    | Subelement of `<pinConf>`. Defines the number of cycles for periodic events. One cycle last for one period and consists of two pin toggling events.   | int value between 1 and 4000              |
 
 \* mandatory elements
 
