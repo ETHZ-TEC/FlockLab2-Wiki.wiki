@@ -1,5 +1,12 @@
 # News
 
+### April 2022: Outdoor observer availability and FlockLab discontinuation announcement
+
+The availability of the outdoor observers (fl-15, fl-17, fl-25, and fl-30) is not guaranteed after June 2022. Please [contact us](people) if you have plans to use those observers for your research.  
+The FlockLab 2 testbed in its current configuration will be discontinued by July 2023. There is the possibility that the testbed will be continued at a different location after this date. For further inquiries, please contact us.
+
+----
+
 ### October 2021: Power measurement aggregation
 
 Power measurements can now be aggregated on the server, i.e. the actual sampling rate on the target can be higher than what you get in the results. Since the aggregated values are averages, measurement accuracy remains unchanged, but temporal resolution is traded in for a smaller file size.  
