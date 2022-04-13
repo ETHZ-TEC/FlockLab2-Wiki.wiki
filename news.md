@@ -2,7 +2,7 @@
 
 ### April 2022: Outdoor observer availability and FlockLab discontinuation announcement
 
-The availability of the outdoor observers (fl-15, fl-17, fl-25, and fl-30) is not guaranteed after June 2022. Please [contact us](people) if you have plans to use those observers for your research.  
+The availability of the outdoor observers (15, 17, 25, and 30) is not guaranteed after June 2022. Please [contact us](people) if you have plans to use those observers for your research.  
 The FlockLab 2 testbed in its current configuration will be discontinued by July 2023. There is the possibility that the testbed will be continued at a different location after this date. For further inquiries, please contact us.
 
 ----
