@@ -7,7 +7,6 @@
 
 # Contact
 
-Forum:  https://groups.google.com/d/forum/flocklab-users  
 Email:  flocklab (at) tik.ee.ethz.ch  
 Website: http://www.flocklab.ethz.ch  
 
