@@ -23,12 +23,14 @@ Switzerland
 
 # The Team behind FlockLab
 
-[Reto Da Forno](https://www.ee.ethz.ch/de/departement/personen-a-bis-z/person-detail.html?persid=147294)  
+[Reto Da Forno](https://tec.ee.ethz.ch/the-group/people/person-detail.html?persid=147294)  
 Technical Staff  
 
-[Roman Trüb](https://ee.ethz.ch/de/departement/personen-a-bis-z/person-detail.MTc5NDgz.TGlzdC8zMjc5LC0xNjUwNTg5ODIw.html)  
+[Roman Trüb](https://tec.ee.ethz.ch/the-group/people/person-detail.html?persid=179483)  
 PhD Student   
 
+[Andreas Biri](https://tec.ee.ethz.ch/the-group/people/person-detail.html?persid=187635)  
+PhD Student
 
 ## Contributors
 
